@@ -6,9 +6,9 @@ Original HTML and CSS by [Ankush Verma](https://github.com/ankushverma5177-AIML)
 
 | Collection | Pages | Original repository |
 | --- | ---: | --- |
-| [Lab manual](AIML1_LAB_MANUAL_EXPERIMENTS/) | 12 | [AIML1_LAB_MANUAL_EXPERIMENTS](https://github.com/ankushverma5177-AIML/AIML1_LAB_MANUAL_EXPERIMENTS) |
-| [CSS layouts](AIML1_CSS/) | 3 | [AIML1_CSS](https://github.com/ankushverma5177-AIML/AIML1_CSS) |
+| [Lab manual](CSE%2010_LAB_MANUAL_EXPERIMENTS/) | 12 | [AIML1_LAB_MANUAL_EXPERIMENTS](https://github.com/ankushverma5177-AIML/AIML1_LAB_MANUAL_EXPERIMENTS) |
+| [CSS layouts](CSE%2010_CSS/) | 3 | [AIML1_CSS](https://github.com/ankushverma5177-AIML/AIML1_CSS) |
 | [Workshop assignments](Workshop-1-Assignment/) | 18 | [Workshop-1-Assignment](https://github.com/ankushverma5177-AIML/Workshop-1-Assignment) |
-| [HTML basics](AIML-1_HTML/) | 4 | [AIML-1_HTML](https://github.com/ankushverma5177-AIML/AIML-1_HTML) |
+| [HTML basics](CSE%2010_HTML/) | 4 | [AIML-1_HTML](https://github.com/ankushverma5177-AIML/AIML-1_HTML) |
 
 The local audio and video files are sample clips. Use sample data in the practice forms.
