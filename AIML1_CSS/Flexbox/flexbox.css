@@ -1,0 +1,33 @@
+.container{
+    min-height: 500px;
+    width: min(800px, 100%);
+    border: 1px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: center;
+    align-items: center; */
+     gap: 10px 20px;
+}
+.item{
+    height: 100px;
+    width: 300px;
+    border: 1px solid black;
+    line-height: 100px;
+    background-color: blue;
+    color: white;
+    box-shadow: 5px 5px 10px black
+}
+
+/* .item3{
+    order: -1;
+
+} */
+
+.item{
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+/* .item2{
+    flex-grow: 2;
+} */

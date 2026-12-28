@@ -1,0 +1,39 @@
+.container{
+    min-height: 500px;
+    width: min(800px, 100%);
+    border: 1px solid black;
+   display: grid;
+   /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)) ;
+   /* grid-template-columns: 100px auto 200px ; */
+   /* grid-template-areas: "header header header header" "main main . sidebar" "Footer footer footer"; */
+   justify-items: center;
+}
+.item{
+    height: 300px;
+    width: 95%;
+    box-sizing: border-box;
+    border: 1px solid black;
+    line-height: 100px;
+    background-color: blue;
+    color: white;
+    box-shadow: 5px 5px 10px black
+
+}
+
+/* .item1{
+    grid-area: sidebar;
+    background-color:cyan;
+}
+.item2{
+    grid-area: sidebar;
+    background-color: blue;
+}
+.item3{
+    grid-area: sidebar;
+    background-color:gray;
+}
+.item4{
+    grid-area: sidebar;
+    background-color:brown;
+} */

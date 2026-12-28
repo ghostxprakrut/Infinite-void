@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+      <style>
+        fieldset { min-width: 0; }
+        input, textarea, select { max-width: 100%; box-sizing: border-box; }
+    </style>
+    <script src="../forms.js" defer></script>
+</head>
+  <body>
+    <form method="dialog">
+      <p>
+        <input type="text" aria-label="Full name" name="fullname" placeholder="Full name" required />
+      </p>
+      <p>
+        <input
+          type="email" aria-label="Email"
+          name="email"
+          placeholder="you@college.edu"
+          required
+        />
+      </p>
+      <p>
+        <input
+          type="tel" aria-label="Mobile"
+          name="mobile"
+          placeholder="10-digit mobile"
+          pattern="[0-9]{10}"
+          title="Enter exactly 10 digits"
+          required
+        />
+      </p>
+      <p>
+        <input
+          type="password" aria-label="Password"
+          name="password"
+          placeholder="Min 6 characters"
+          minlength="6"
+          required
+        />
+      </p>
+      <p>
+        <input
+          type="number" aria-label="Age"
+          name="age"
+          placeholder="Age (17-30)"
+          min="17"
+          max="30"
+          required
+        />
+      </p>
+      <button type="submit">Register</button>
+        <p><output role="status">Demo only. Use sample data.</output></p>
+    </form>
+  </body>
+</html>

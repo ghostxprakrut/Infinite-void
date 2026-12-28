@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Feedback</title>
+      <style>
+        fieldset { min-width: 0; }
+        input, textarea, select { max-width: 100%; box-sizing: border-box; }
+    </style>
+    <script src="../forms.js" defer></script>
+</head>
+  <body>
+    <form method="dialog">
+      <p>
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+          <option>ECE</option>
+          <option>CSE</option>
+          <option>IT</option>
+          <option>ME</option>
+        </select>
+      </p>
+      <p>
+        <label for="feedback">Feedback:</label><br />
+        <textarea
+          id="feedback"
+          name="feedback"
+          rows="5"
+          cols="35"
+          placeholder="Write here..."
+        ></textarea>
+      </p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+      <button type="button" onclick="alert('Button clicked!')">Click Me</button>
+        <p><output role="status">Demo only. Use sample data.</output></p>
+    </form>
+  </body>
+</html>
