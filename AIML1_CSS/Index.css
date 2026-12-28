@@ -1,19 +1,19 @@
 /* div {
     box-sizing: border-box;
     color: blue;
-    height: 100px;
+    height: 100px;      
     width: 300px;
     padding: 10px;
     border: 2px solid black;
     margin: 5px;
-
+    
 } */
 
 .inner{
-    display: inline-block;
+    display: inline-block; 
     box-sizing: border-box;
     color: blue;
-    height: 300px;
+    height: 300px;      
     width: 200px;
     padding: 10px;
     border: 2px solid black;

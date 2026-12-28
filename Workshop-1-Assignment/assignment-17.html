@@ -4,20 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Form Validation</title>
-      <style>
-        fieldset { min-width: 0; }
-        input, textarea, select { max-width: 100%; box-sizing: border-box; }
-    </style>
-    <script src="../forms.js" defer></script>
-</head>
+  </head>
   <body>
-    <form method="dialog">
+    <form action="submit.php" method="post">
       <p>
-        <input type="text" aria-label="Full name" name="fullname" placeholder="Full name" required />
+        <input type="text" name="fullname" placeholder="Full name" required />
       </p>
       <p>
         <input
-          type="email" aria-label="Email"
+          type="email"
           name="email"
           placeholder="you@college.edu"
           required
@@ -25,7 +20,7 @@
       </p>
       <p>
         <input
-          type="tel" aria-label="Mobile"
+          type="tel"
           name="mobile"
           placeholder="10-digit mobile"
           pattern="[0-9]{10}"
@@ -35,7 +30,7 @@
       </p>
       <p>
         <input
-          type="password" aria-label="Password"
+          type="password"
           name="password"
           placeholder="Min 6 characters"
           minlength="6"
@@ -44,7 +39,7 @@
       </p>
       <p>
         <input
-          type="number" aria-label="Age"
+          type="number"
           name="age"
           placeholder="Age (17-30)"
           min="17"
@@ -53,7 +48,6 @@
         />
       </p>
       <button type="submit">Register</button>
-        <p><output role="status">Demo only. Use sample data.</output></p>
     </form>
   </body>
 </html>

@@ -4,19 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Registration Form</title>
-    <style>
-        fieldset { min-width: 0; }
-        input, textarea, select { max-width: 100%; box-sizing: border-box; }
-    </style>
-    <script src="../forms.js" defer></script>
 </head>
 <body>
 
     <hr>
-    <h2 style="text-align: center">Student Registration Form</h2>
+    <h2 align="center">Student Registration Form</h2>
     <hr>
 
-    <form method="dialog">
+    <form>
         <fieldset>
         <label for="fullname">Full Name:</label>
         <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
@@ -60,11 +55,12 @@
         <input type="submit" value="Register">
         <input type="reset" value="Clear">
     </fieldset>
-        <p><output role="status">Demo only. Use sample data.</output></p>
     </form>
+    
+
 
     <hr>
-    <p style="text-align: center"><small>&copy; 2025 Student Registration Portal</small></p>
+    <p align="center"><small>&copy; 2025 Student Registration Portal</small></p>
     <hr>
 
 </body>

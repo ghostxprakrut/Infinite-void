@@ -5,6 +5,7 @@
     box-sizing: border-box;
 }
 
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -15,10 +16,12 @@
     position: relative;
 }
 
+
 .logo {
     font-size: 1.5rem;
     font-weight: bold;
 }
+
 
 .nav-links {
     display: flex;
@@ -35,6 +38,7 @@
     font-size: 1rem;
 }
 
+
 .actions a {
     margin-left: 15px;
     color: white;
@@ -42,15 +46,18 @@
     font-weight: bold;
 }
 
+
 .hamburger {
     display: none;
     font-size: 2rem;
     cursor: pointer;
 }
 
+
 #menu-toggle {
     display: none;
 }
+
 
 @media (max-width: 768px) {
     .nav-links {
@@ -73,19 +80,8 @@
         display: block;
     }
 
+
     #menu-toggle:checked+.hamburger+.nav-links {
         display: flex;
     }
-}
-@media (max-width: 768px) {
-    #menu-toggle {
-        display: block;
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        opacity: 0;
-    }
-    #menu-toggle:focus-visible + label { outline: 2px solid white; }
-    .navbar { flex-wrap: wrap; gap: 10px; }
-    .nav-links { top: 100%; }
 }
